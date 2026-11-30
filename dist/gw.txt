@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式（逐条规则）
-# 自动生成于 2026-11-29 12:45:33
+# 自动生成于 2026-11-30 13:19:38
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -63,7 +63,7 @@ https://doh.pub/dns-query
 [/youku.com/]https://dns.alidns.com/dns-query
 
 #==================================================
-# 国外域名规则（共 33011 个域名，逐条规则）
+# 国外域名规则（共 33014 个域名，逐条规则）
 # 已排除 18 个自定义DNS域名（含通配符模糊覆盖）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -1254,6 +1254,7 @@ https://doh.pub/dns-query
 [/aib.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aibaobei.me/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aicoin.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/aicu.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aidc.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aig/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aigo/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -7806,6 +7807,7 @@ https://doh.pub/dns-query
 [/danemarket.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/danilo.to/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/danke4china.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/danmakus.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/danmarkbeatsbydrdre.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/danskpornofilm.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/dansmovies.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -26523,6 +26525,7 @@ https://doh.pub/dns-query
 [/soylentnews.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/sp.cool/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spa.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/spacedesk.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spaceexplored.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spaceforce.mil/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spacely.com.au/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
