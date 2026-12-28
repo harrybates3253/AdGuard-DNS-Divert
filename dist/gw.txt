@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式（逐条规则）
-# 自动生成于 2026-12-27 11:37:01
+# 自动生成于 2026-12-28 11:59:16
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -63,7 +63,7 @@ https://doh.pub/dns-query
 [/youku.com/]https://dns.alidns.com/dns-query
 
 #==================================================
-# 国外域名规则（共 33022 个域名，逐条规则）
+# 国外域名规则（共 33059 个域名，逐条规则）
 # 已排除 18 个自定义DNS域名（含通配符模糊覆盖）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -1920,6 +1920,7 @@ https://doh.pub/dns-query
 [/anniesland-fe.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/anniesland.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/annstores.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/anntw.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/annualpelvicexam.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/annualreviews.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/anobii.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -2631,6 +2632,7 @@ https://doh.pub/dns-query
 [/asiaone.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/asiasociety.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/asiatgp.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/asiatimes.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/asiatoday.us/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/ask-sam.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/ask.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -5443,6 +5445,7 @@ https://doh.pub/dns-query
 [/bumptunes.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/bunbunhk.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/bunnylust.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/bunshun.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/burningcamel.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/burnley.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/burstly.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -6153,6 +6156,7 @@ https://doh.pub/dns-query
 [/cdnjs.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cdnlab.live/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cdnpure.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/cdns.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cdnst.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cdp1989.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cdp1998.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -6453,7 +6457,9 @@ https://doh.pub/dns-query
 [/chi-med.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chi.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chialumni.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/chiangraitimes.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chianxv.buzz/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/chibanippo.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chicagolandbmw.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chicagoncmtv.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chichester.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -6616,6 +6622,7 @@ https://doh.pub/dns-query
 [/chubold.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chubun.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chugd.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/chugoku-np.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chuls.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chuneo.xyz/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/chunja19.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -6970,6 +6977,7 @@ https://doh.pub/dns-query
 [/cncrivals.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cnd.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cnet.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/cnews.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cnex.org.cn/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cnineu.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cnitter.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -8179,6 +8187,7 @@ https://doh.pub/dns-query
 [/diamantewebcam.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/diamm.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/diamond.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/diamond.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/diamondgirls.co.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/diamondgirlstudio.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/dianapost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -12366,6 +12375,7 @@ https://doh.pub/dns-query
 [/globaljihad.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/globalmediaoutreach.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/globalmuseumoncommunism.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/globalnewstv.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/globalrescue.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/globalriskregulator.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/globalsecurity.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -13094,6 +13104,7 @@ https://doh.pub/dns-query
 [/gumroad.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/gumtree.sg/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/gun-world.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/gunosy.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/gunsamerica.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/gunsandammo.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/guo.media/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -13958,6 +13969,7 @@ https://doh.pub/dns-query
 [/hogarth.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/hoge.7jp.info/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/hojemacau.com.mo/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/hokkaido-np.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/hola.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/hola.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/holaporno.xxx/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -14608,6 +14620,7 @@ https://doh.pub/dns-query
 [/i-cable.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/i-centralwm.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/i-lab.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/i-meihua.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/i-o-u.info/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/i-part.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/i-scmp.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -15970,6 +15983,7 @@ https://doh.pub/dns-query
 [/izles.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/izlesem.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/izmirautodeskegitimleri.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/j-cast.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/j.mp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/j2objc.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/jabcomix.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -16195,6 +16209,7 @@ https://doh.pub/dns-query
 [/jb.gg/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/jb22.lol/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/jbe-platform.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/jbpress.ismedia.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/jbtalks.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/jbtalks.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/jbtalks.my/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -16595,6 +16610,7 @@ https://doh.pub/dns-query
 [/kamisama-maeda-lab.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kampalaexclusiveescorts.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kanald.com.tr/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/kanaloco.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kanav.info/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kangye.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kankan.today/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -16858,6 +16874,7 @@ https://doh.pub/dns-query
 [/knti.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/koalaporn.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kobbeatssbydredk.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/kobe-np.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kobe-pastel.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kobo.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kobobooks.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -16962,6 +16979,7 @@ https://doh.pub/dns-query
 [/kyofun.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kyohk.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kyoto/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/kyoto-np.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kyoyue.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kyurem.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/kyzyhello.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -20600,10 +20618,12 @@ https://doh.pub/dns-query
 [/news.co.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.com.au/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.ebc.net.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/news.livedoor.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.msn.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.mt.co.kr/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.nationalgeographic.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.net.au/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/news.ntv.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.omy.sg/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.seehua.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/news.sina.com.hk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -20631,6 +20651,7 @@ https://doh.pub/dns-query
 [/newscorpaustralia.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsdetox.ca/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsdh.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/newsdig.tbs.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsensations.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsextv.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsexwap.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -20647,6 +20668,7 @@ https://doh.pub/dns-query
 [/newsmaxtv.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsnowfox.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newspeak.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/newspicks.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsprestigenetwork.com.au/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newsprinters.co.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/newssyndication.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -20791,6 +20813,7 @@ https://doh.pub/dns-query
 [/nicovideo.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/niees.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/niesr.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/nifty.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nighost.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/night.livedoor.biz/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nightclub.eu/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -21022,6 +21045,7 @@ https://doh.pub/dns-query
 [/niosii.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/niran.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nirsoft.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/nishinippon.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nismod.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nist.gov/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nitter.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -21691,6 +21715,7 @@ https://doh.pub/dns-query
 [/okazudouga.tokyo/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/okcoin.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/okex.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/okinawatimes.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/okk.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/okkisokuho.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/oklink.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -22822,6 +22847,7 @@ https://doh.pub/dns-query
 [/pinterest.vn/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/pinterestmail.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/pintool.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/pinview.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/pinyinxiang.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/pion.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/pioneer-worker.forums-free.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -23528,6 +23554,7 @@ https://doh.pub/dns-query
 [/presentationzen.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/presidencylondoncollege.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/president.ir/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/president.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/presidentlee.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/press.vin/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/prestige-av.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -26124,6 +26151,7 @@ https://doh.pub/dns-query
 [/sloan.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/slobodnaevropa.mk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/slotbitches.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/slownews.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/slsa.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/slss.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/slt-cdt.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -26154,6 +26182,7 @@ https://doh.pub/dns-query
 [/smartline.com.au/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/smartmailcloud.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/smartnastran.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/smartnews.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/smartone.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/smartoneholdings.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/smartonerobotics.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -27528,6 +27557,7 @@ https://doh.pub/dns-query
 [/taiwannews.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/taiwanonline.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/taiwansex.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/taiwantimes.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/taiwantoday.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/taiwantp.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/taiwantt.org.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -27591,6 +27621,7 @@ https://doh.pub/dns-query
 [/targetedgrad.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/targetimg1.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tarn.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/taronews.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tarr.uspto.gov/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tasc.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tascn.com.au/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -27861,8 +27892,11 @@ https://doh.pub/dns-query
 [/thaichix.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thaicn.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thaicuties.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/thaiexaminer.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thaigirls.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thaigirls100.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/thaipbsworld.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/thaipublica.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thamesgatewaycollege.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thamesvalleytraining.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/thanet.ac.uk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -28401,6 +28435,7 @@ https://doh.pub/dns-query
 [/tokyo/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tokyo-247.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tokyo-hot.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/tokyo-np.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tokyo-porn-tube.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tokyo-sports.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tokyo-tosho.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -29049,6 +29084,7 @@ https://doh.pub/dns-query
 [/tx.me/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tx5254.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/tx5ptbp7.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/txbiz.tv-tokyo.co.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/txcloud.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/txdirectv.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/txmblr.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -31529,6 +31565,7 @@ https://doh.pub/dns-query
 [/www1.biz/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/www2.ohchr.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/www2.rocketbbs.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/www3.nhk.or.jp/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/www8-hp.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/wwwapple.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/wwwapple.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
